@@ -10,6 +10,6 @@ Topics to complete
 * About working at school
 * About everything
 
-`print("Hello, world!")
-for i in range(1000):
-   print("Do not warry. Be Happy!")`
+`print("Hello, world!")`
+`for i in range(1000):`
+   `print("Do not warry. Be Happy!")`
